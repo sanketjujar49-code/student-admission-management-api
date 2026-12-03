@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Admission Management API
 
 A REST API built using Python and FastAPI to manage student admission records.
@@ -69,3 +70,7 @@ http://127.0.0.1:8000/docs
 ## API Testing
 
 Postman collection: `Student_Admission_API.postman_collection.json`
+=======
+# student-admission-management-api
+REST API for managing student admissions using Python, FastAPI, SQLAlchemy and SQLite.
+>>>>>>> 8cb0c95dce8c2171ba23f4b03cebf4317599f25d
